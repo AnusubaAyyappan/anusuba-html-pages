@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Progress Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            padding: 30px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .tracker {
+            max-width: 500px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 20px;
+        }
+        progress, meter {
+            width: 100%;
+            height: 20px;
+            margin-top: 8px;
+        }
+        p {
+            margin-top: 5px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Course Progress Tracker</h1>
+
+    <div class="tracker">
+        <!-- Course Progress -->
+        <label for="courseProgress">Course Completion</label>
+        <progress id="courseProgress" value="65" max="100"></progress>
+        <p>65% of the course has been completed.</p>
+
+        <!-- Skill Level -->
+        <label for="skillLevel">Skill Proficiency Level</label>
+        <meter id="skillLevel" min="0" max="10" value="7" low="3" high="8" optimum="9"></meter>
+        <p>Current skill level: 7 out of 10 (Intermediate to Advanced).</p>
+    </div>
+
+</body>
+</html>
