@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Expense</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Add Your Expense</h1>
+
+        <!-- Expense Form -->
+        <form id="expenseForm">
+            <input type="text" id="expenseName" placeholder="Expense Name">
+            <input type="number" id="amount" placeholder="Amount">
+            <input type="text" id="category" placeholder="Category">
+            <button type="submit">Submit</button>
+        </form>
+
+        <!-- Messages -->
+        <p id="message"></p>
+
+        <!-- Expense List -->
+        <div id="expenseList"></div>
+    </div>
+
+    <script src="expense.js"></script>
+</body>
+</html>
